@@ -22,10 +22,14 @@ Projeto em Python utilizando **SQLite** (`sqlite3` da biblioteca padrão) para s
 
 - **Python 3.x** (o módulo `sqlite3` já vem embutido na biblioteca padrão do Python).
 
-## Como Executar
+## Como Obter e Executar o Projeto
 
-Clone o repositório e acesse a pasta do projeto:
+### Opção 1: Baixando o `.zip` pelo navegador
+1. Na página do repositório no GitHub, clique em **<> Code** e depois em **Download ZIP**.
+2. Extraia o arquivo `.zip` em uma pasta no seu computador.
+3. Abra o terminal dentro da pasta extraída e execute os scripts abaixo.
 
+### Opção 2: Clonando via Git
 ```bash
 git clone [https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
 cd SEU-REPOSITORIO
